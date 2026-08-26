@@ -200,7 +200,3 @@ pytest --cov=src tests/
 # Run specific test
 pytest tests/test_agent.py -v
 ```
-
-## License
-
-MIT
